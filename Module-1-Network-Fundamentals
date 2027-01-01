@@ -1,1 +1,38 @@
+# Module 1 – Network Fundamentals
 
+## Objective
+
+Understand the fundamental networking protocols and communication mechanisms required for network traffic analysis and cybersecurity investigations.
+
+## Learning Topics
+
+1. DNS – Domain Name System
+2. TCP – Transmission Control Protocol
+3. UDP – User Datagram Protocol
+4. ARP – Address Resolution Protocol
+5. ICMP – Internet Control Message Protocol
+6. HTTP and HTTPS
+7. TLS Handshake
+
+## Practical Exercises
+
+| Exercise | Topic | Status |
+|---|---|---|
+| 01 | DNS Traffic Analysis | In Progress |
+| 02 | TCP Three-Way Handshake | Planned |
+| 03 | UDP Traffic Analysis | Planned |
+| 04 | ARP Analysis | Planned |
+| 05 | ICMP Analysis | Planned |
+
+## Tools
+
+- Wireshark
+- TShark
+- Windows Command Prompt
+- Python
+
+## Learning Approach
+
+Each exercise will include practical packet captures, Wireshark analysis, observations, screenshots and technical findings.
+
+The objective is to develop practical networking and cybersecurity investigation skills.
